@@ -10,7 +10,7 @@ import logging
 logging.basicConfig(filename="weather.log",level=logging.INFO , format="%(asctime)s %(levelname)s %(message)s" ,    encoding="utf-8")
 load_dotenv()
 api_key=os.getenv("API_KEY")
-cities=["Doha","Dubai","Tokyo","Kyoto","Osaka"]
+cities=["Doha","Dubai","Tokyo","Kyoto","Osaka","Jeddah"]
 
 if __name__ == "__main__":
     while True:
